@@ -1,0 +1,9 @@
+* * * * * /usr/local/bin/php /home/USERNAME/public_html/artisan queue:work --stop-when-empty --sleep=1
+
+/usr/local/bin/php → lokasi PHP di hosting
+
+/home/USERNAME/public_html/ → lokasi project Laravel
+
+Email : payroll.altima@gmail.com
+Pass : Payrollaltima123
+App Pass : lxvbnwacddvxebik 
